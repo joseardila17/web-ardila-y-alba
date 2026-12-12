@@ -82,6 +82,8 @@ ardila-alba-web/
 
 ## Cómo empezar
 
+**Requisitos:** Node.js 22.12 o superior (lo exige Astro 6) y npm. No hace falta configurar variables de entorno para desarrollo local.
+
 ### 1. Instalar dependencias
 
 ```bash
